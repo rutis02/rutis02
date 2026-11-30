@@ -34,6 +34,17 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+
+
+### 🐍 Contribution Activity
+<div align="center">
+  <img src="https://raw.githubusercontent.com/rutis02/rutis02/output/github-snake-neon.svg" width="100%" alt="Neon Contribution Snake" />
+</div>
+
+### 🏙️ 3D Contribution Skyline
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline" />
+</div>
 ---
 
 
