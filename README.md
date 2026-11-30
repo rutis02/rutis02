@@ -1,26 +1,48 @@
-## 📚 Tech Stack
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<div align="center">
 
-## 🛠️ Tools I use
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Pterodactyl](https://img.shields.io/badge/Pterodactyl-0E4688?style=for-the-badge&logo=pterodactyl&logoColor=white)
+<!-- Banner sóng chuyển động -->
+<img src="./header.svg" width="100%" alt="Header Banner" />
 
-## 🎵 Music Providers that I use
-![Apple Music](https://img.shields.io/badge/Apple_Music-9933CC?style=for-the-badge&logo=apple-music&logoColor=white)
-![Spotify](https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white)
+<!-- Chữ chạy 7 màu -->
+<img src="./typing.svg" width="100%" alt="Typing Animation" />
+
+</div>
+
+---
+
+## 🎮 Game Engines
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-222C37?style=for-the-badge&logo=unity&logoColor=white)
+
+## 🎨 3D Graphics & VFX
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIj48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHJ4PSI0IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBzdHJva2Utd2lkdGg9IjEuOCIgZD0iTTYuNSAxNi41di05aDIuOGEyLjIgMi4yIDAgMCAxIDAgNC40SDYuNW0xMS0xLjZjLS40LS4zLTEtLjUtMS43LS41LS45IDAtMS41LjQtMS41IDEgMCAxLjQgMy4zLjkgMy4zIDIuNyAwIC45LS44IDEuNS0yIDEuNS0uOCAwLTEuNS0uMi0yLS42Ii8+PC9zdmc+)
+![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIj48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHJ4PSI0IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBzdHJva2Utd2lkdGg9IjEuOCIgZD0iTTYuMiAxNi41TDguNiA4bDIuNCA4LjVNNyAxNGgzLjJtNy4zLS44aC00LjJhMi4xIDIuMSAwIDEgMSA0LjItLjN2LjN6bS0uNSAyLjVjLS41LjQtMS4xLjYtMS44LjYtMS4zIDAtMi4xLS44LTIuMS0yLjEiLz4gIDwvc3ZnPg==)
+
+## 💻 Programming Languages
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIj48cGF0aCBzdHJva2Utd2lkdGg9IjEuOCIgZD0iTTEyIDJsOC41IDV2MTBMMTIgMjJsLTguNS01VjdMMTIgMnptLTEgOC4yYTIuNSAyLjUgMCAxIDAgMCAzLjYiLz48cGF0aCBzdHJva2Utd2lkdGg9IjEuMyIgZD0iTTE0LjIgOXY2bTIuMy02djZNMTMgMTAuOGg0LjVNMTMgMTMuMmg0LjUiLz48L3N2Zz4g)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+
+## ⚙️ Software Engineering & IDEs
+![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=for-the-badge&logo=jetbrains&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0iTTE3LjUgMkw4LjcgMTAuMSA0LjIgNi42IDIgNy43djguNmwyLjIgMS4xIDQuNS0zLjVMMTcuNSAyMmw0LjUtMi4yVjQuMkwxNy41IDJ6bTAgNS4zdjkuNEwxMS44IDEybDUuNy00Ljd6Ii8+PC9zdmc+)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0iTTE3LjUgMkw4LjUgMTAuNSA0IDcgMiA4bDYgNC02IDQgMiAxIDQuNS0zLjVMMTcuNSAyMmw0LjUtMi4yVjQuMkwxNy41IDJ6bTAgNS41djlMMTEuNSAxMmw2LTQuNXogIi8+PC9zdmc+)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
 
 ## 💰 You can help me by Donating
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/ten-cua-ban)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/tringuyentn)
+
+
+<!-- Banner chân trang chuyển động -->
+<img src="./footer.svg" width="100%" alt="Footer Banner" />
 <!--
 **rutis02/rutis02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
