@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#131B2E" />
+      <stop offset="100%" stop-color="#1B1438" />
+    </linearGradient>
+
+    
+    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#7B2CBF" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0.28" />
+    </linearGradient>
+
+    
+    <linearGradient id="neonRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="35%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#FF2A85" />
+    </linearGradient>
+
+    
+    <pattern id="viewportGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.12" />
+    </pattern>
+
+    
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <path fill="#3B82F6" opacity="0.22" d="M 0 0 L 2400 0 L 2400 185 C 2300 220, 2300 150, 2200 185 C 2100 220, 2100 150, 2000 185 C 1900 220, 1900 150, 1800 185 C 1700 220, 1700 150, 1600 185 C 1500 220, 1500 150, 1400 185 C 1300 220, 1300 150, 1200 185 C 1100 220, 1100 150, 1000 185 C 900 220, 900 150, 800 185 C 700 220, 700 150, 600 185 C 500 220, 500 150, 400 185 C 300 220, 300 150, 200 185 C 100 220, 100 150, 0 185 Z">
+    <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="14s" repeatCount="indefinite" />
+  </path>
+
+  
+  <path fill="url(#waveMid)" d="M 0 0 L 2400 0 L 2400 175 C 2250 130, 2250 220, 2100 175 C 1950 130, 1950 220, 1800 175 C 1650 130, 1650 220, 1500 175 C 1350 130, 1350 220, 1200 175 C 1050 130, 1050 220, 900 175 C 750 130, 750 220, 600 175 C 450 130, 450 220, 300 175 C 150 130, 150 220, 0 175 Z">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite" />
+  </path>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="7s" repeatCount="indefinite" />
+    <path fill="url(#bgGrad)" d="M 0 0 L 2400 0 L 2400 165 C 2250 205, 2250 125, 2100 165 C 1950 205, 1950 125, 1800 165 C 1650 205, 1650 125, 1500 165 C 1350 205, 1350 125, 1200 165 C 1050 205, 1050 125, 900 165 C 750 205, 750 125, 600 165 C 450 205, 450 125, 300 165 C 150 205, 150 125, 0 165 Z" />
+    <path fill="url(#viewportGrid)" d="M 0 0 L 2400 0 L 2400 165 C 2250 205, 2250 125, 2100 165 C 1950 205, 1950 125, 1800 165 C 1650 205, 1650 125, 1500 165 C 1350 205, 1350 125, 1200 165 C 1050 205, 1050 125, 900 165 C 750 205, 750 125, 600 165 C 450 205, 450 125, 300 165 C 150 205, 150 125, 0 165 Z" />
+    
+    <path fill="none" stroke="url(#neonRim)" stroke-width="3" filter="url(#neonGlow)" d="M 2400 165 C 2250 205, 2250 125, 2100 165 C 1950 205, 1950 125, 1800 165 C 1650 205, 1650 125, 1500 165 C 1350 205, 1350 125, 1200 165 C 1050 205, 1050 125, 900 165 C 750 205, 750 125, 600 165 C 450 205, 450 125, 300 165 C 150 205, 150 125, 0 165" />
+  </g>
+
+  
+  <g transform="translate(135, 58)" filter="url(#neonGlow)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="3.6s" repeatCount="indefinite" />
+      
+      <path d="M 22 14 H 66 C 77 14 84 23 86 35 L 88 50 C 89 57 83 62 77 59 L 64 51 H 24 L 11 59 C 5 62 -1 57 0 50 L 2 35 C 4 23 11 14 22 14 Z" fill="#0F172A" stroke="#00F5D4" stroke-width="2.5" />
+      
+      <path d="M 22 25 V 39 M 15 32 H 29" stroke="#00F5D4" stroke-width="3" stroke-linecap="round" />
+      
+      <circle cx="66" cy="26" r="2.3" fill="#FF2A85" />
+      <circle cx="73" cy="32" r="2.3" fill="#FFD500" />
+      <circle cx="66" cy="38" r="2.3" fill="#00E676" />
+      <circle cx="59" cy="32" r="2.3" fill="#38BDF8" />
+    </g>
+  </g>
+
+  
+  <g transform="translate(990, 52)" filter="url(#neonGlow)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="4.2s" repeatCount="indefinite" />
+      
+      <polygon points="40,6 72,24 72,60 40,78 8,60 8,24" fill="#0F172A" fill-opacity="0.7" stroke="#A855F7" stroke-width="2.5" stroke-linejoin="round" />
+      <polyline points="8,24 40,42 72,24" fill="none" stroke="#00F5D4" stroke-width="2" />
+      <line x1="40" y1="42" x2="40" y2="78" stroke="#00F5D4" stroke-width="2" />
+      
+      <circle cx="40" cy="42" r="3.5" fill="#FF2A85" />
+    </g>
+  </g>
+
+  
+  <circle cx="290" cy="42" r="2" fill="#00F5D4">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="910" cy="45" r="2.5" fill="#FF2A85">
+    <animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="340" cy="128" r="2" fill="#A855F7">
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="860" cy="125" r="2" fill="#38BDF8">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="600" y="76" text-anchor="middle" fill="#FFFFFF" filter="url(#neonGlow)" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="2">
+    GAME DEV &amp; SOFTWARE ENGINEER
+  </text>
+  <text x="600" y="112" text-anchor="middle" fill="#00F5D4" font-family="&#39;Cascadia Code&#39;, &#39;Fira Code&#39;, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="3.5">
+    &lt; UNREAL • UNITY • C++ • C# • 3D &amp; VFX /&gt;
+  </text>
+</svg>
