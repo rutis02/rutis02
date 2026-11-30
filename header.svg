@@ -60,11 +60,8 @@
   <g transform="translate(135, 58)" filter="url(#neonGlow)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="3.6s" repeatCount="indefinite" />
-      
       <path d="M 22 14 H 66 C 77 14 84 23 86 35 L 88 50 C 89 57 83 62 77 59 L 64 51 H 24 L 11 59 C 5 62 -1 57 0 50 L 2 35 C 4 23 11 14 22 14 Z" fill="#0F172A" stroke="#00F5D4" stroke-width="2.5" />
-      
       <path d="M 22 25 V 39 M 15 32 H 29" stroke="#00F5D4" stroke-width="3" stroke-linecap="round" />
-      
       <circle cx="66" cy="26" r="2.3" fill="#FF2A85" />
       <circle cx="73" cy="32" r="2.3" fill="#FFD500" />
       <circle cx="66" cy="38" r="2.3" fill="#00E676" />
@@ -76,11 +73,9 @@
   <g transform="translate(990, 52)" filter="url(#neonGlow)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="4.2s" repeatCount="indefinite" />
-      
       <polygon points="40,6 72,24 72,60 40,78 8,60 8,24" fill="#0F172A" fill-opacity="0.7" stroke="#A855F7" stroke-width="2.5" stroke-linejoin="round" />
       <polyline points="8,24 40,42 72,24" fill="none" stroke="#00F5D4" stroke-width="2" />
       <line x1="40" y1="42" x2="40" y2="78" stroke="#00F5D4" stroke-width="2" />
-      
       <circle cx="40" cy="42" r="3.5" fill="#FF2A85" />
     </g>
   </g>
@@ -100,10 +95,7 @@
   </circle>
 
   
-  <text x="600" y="76" text-anchor="middle" fill="#FFFFFF" filter="url(#neonGlow)" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="2">
-    GAME DEV &amp; SOFTWARE ENGINEER
-  </text>
-  <text x="600" y="112" text-anchor="middle" fill="#00F5D4" font-family="&#39;Cascadia Code&#39;, &#39;Fira Code&#39;, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="3.5">
-    &lt; UNREAL • UNITY • C++ • C# • 3D &amp; VFX /&gt;
+  <text x="600" y="94" text-anchor="middle" fill="#FFFFFF" filter="url(#neonGlow)" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="1.5">
+    Game Developer &amp; Software Engineer
   </text>
 </svg>
