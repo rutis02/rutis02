@@ -1,14 +1,10 @@
 <div align="center">
 
-<!-- Banner sóng chuyển động -->
 <img src="./header.svg" width="100%" alt="Header Banner" />
 
-<!-- Chữ chạy 7 màu -->
 <img src="./typing.svg" width="100%" alt="Typing Animation" />
 
 </div>
-
----
 
 ## 🎮 Game Engines
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
@@ -35,24 +31,22 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 
-
+<!--
 ### 🐍 Contribution Activity
 <div align="center">
   <img src="https://raw.githubusercontent.com/rutis02/rutis02/output/github-snake-neon.svg" width="100%" alt="Neon Contribution Snake" />
 </div>
+-->
 
 ### 🏙️ 3D Contribution Skyline
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline" />
 </div>
----
-
 
 ## 💰 You can help me by Donating
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/tringuyentn)
 
 
-<!-- Banner chân trang chuyển động -->
 <img src="./footer.svg" width="100%" alt="Footer Banner" />
 <!--
 **rutis02/rutis02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
